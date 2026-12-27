@@ -70,14 +70,13 @@
 ### 📊 Evidence I Do, in Fact, Write Code
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LesNicknicky&show_icons=true&bg_color=101935&border_color=114EA0&title_color=D93B38&icon_color=D93B38&text_color=F8F9FA&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LesNicknicky&layout=compact&bg_color=101935&border_color=D93B38&title_color=FFFFFF&text_color=F8F9FA&hide_border=false" alt="Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LesNicknicky&theme=tokyonight" alt="GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LesNicknicky&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p>
   <img src="https://github-readme-streak-stats.herokuapp.com?user=LesNicknicky&theme=dark&background=101935&border=114EA0&ring=D93B38&fire=D93B38&currStreakLabel=FFFFFF&sideLabels=F8F9FA&dates=9FB1D6" alt="GitHub Streak" />
 </p>
-
 ---
 
 ### 🎯 The Master Plan (Subject to Slight Panic)
