@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./header.jpg" width="100%" alt="Rahiem Reyel — London Calling • Developer Material" />
+<img src="./header.jpeg" width="100%" alt="Rahiem Reyel — London Calling • Developer Material" />
 
 <br/>
 
