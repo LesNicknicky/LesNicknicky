@@ -1,156 +1,118 @@
-<!-- THE LAST OF US — FIREFLY PROFILE -->
+<!-- LONDON CALLING — BOYFRIEND MATERIAL EDITION -->
 
 <div align="center">
 
-<!-- Spore burst separator -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2d5a27,1a3d14,4a7c3f&height=120&section=header&text=&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:114EA0,60:2E3B94,100:D93B38&height=120&section=header&text=&animation=fadeIn" width="100%" />
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║  [ FIREFLY NETWORK — ENCRYPTED TRANSMISSION ]                ║
-║  SIGNAL ORIGIN: QUARANTINE ZONE 7 — SECTOR: GITHUB          ║
-║  THREAT LEVEL: CORDYCEPS STAGE 1 DETECTED NEARBY            ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-<br/>
-
-<!-- Firefly logo styled title -->
 <h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=28&duration=3000&pause=1000&color=8FBC5A&center=true&vCenter=true&width=600&lines=When+You're+Lost+in+the+Darkness...;Look+for+the+Light.;%5B+DEVELOPER+%2F+SURVIVOR+%5D;Still+Here.+Still+Building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=600&size=32&duration=2800&pause=1000&color=D93B38&center=true&vCenter=true&width=600&lines=LONDON+CALLING.;RAHIEM+REYEL;FRONTEND+%26+ASPIRING+FULLSTACK;POP+IN,+WON'T+YOU%3F" alt="Typing SVG" />
 </h1>
 
-<br/>
+<p><strong>Wanted: One (dependable) developer. Practically perfect in every way.</strong></p>
 
-> *"I struggled for a long time with survivin'.*
-> *And you... No matter what, you keep finding something to fight for."*
+<p>
+  <a href="https://YOUR-PORTFOLIO.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-114EA0?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/YOUR-PROFILE"><img src="https://img.shields.io/badge/LINKEDIN-D93B38?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/TWITTER-114EA0?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="Twitter" /></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/SAY_HELLO-D93B38?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
+</p>
 
-<br/>
-
----
-
-### 🍄 `IDENTITY CARD — FIREFLY CLEARANCE`
-
-```
-┌─────────────────────────────────────────────────────────┐
-│                                                         │
-│   CALLSIGN  :  Leviathan                                │
-│   FACTION   :  No one, I work alone                     │
-│   BASE CAMP :  Manila QZ                                │
-│   SPECIALTY :  All around Utility, I adapt.             │
-│   STATUS    :  ██████████░░░  MOSTLY HUMAN              │
-│                                                         │
-│   "I never believed in luck, I just believe in myself"  │
-└─────────────────────────────────────────────────────────┘
-```
+<img src="https://komarev.com/ghpvc/?username=LesNicknicky&label=CALLERS&color=D93B38&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-<div align="center">
+### 📋 About Me
 
-### 🌿 `SURVIVAL KIT — TECH STACK`
-
-*Everything I carry through the wasteland*
-
-</div>
-
-```yaml
-# LOADOUT — scavenged and battle-tested
-
-LANGUAGES:
-  - JavaScript   ████████████░░  deadly at close range
-  - Python       ██████████░░░░  reliable in the field
-  - TypeScript   ████████░░░░░░  surgical precision
-
-FRAMEWORKS:
-  - React        ████████████░░  fortified & trusted
-  - Node.js      ██████████░░░░  keeps the lights on
-  - Next.js      ████████░░░░░░  scouted, learning fast
-
-TOOLS:
-  - Git          ████████████░░  muscle memory
-  - Docker       ████████░░░░░░  sealed environments
-  - VS Code      ████████████░░  never leaves my side
-```
+<table>
+  <tr>
+    <td><strong>Name</strong></td>
+    <td>Rahiem Reyel <sub>(also known as <em>Leviathan</em>)</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Based in</strong></td>
+    <td>Manila, Philippines</td>
+  </tr>
+  <tr>
+    <td><strong>Focus</strong></td>
+    <td>Frontend Engineering & Aspiring Fullstack Development</td>
+  </tr>
+  <tr>
+    <td><strong>Strength</strong></td>
+    <td>All-around utility — I adapt, learn fast, and ship clean work</td>
+  </tr>
+  <tr>
+    <td><strong>Motto</strong></td>
+    <td><em>"I never believed in luck, I just believe in myself."</em></td>
+  </tr>
+</table>
 
 ---
 
+### 🧰 The Toolkit
+
+*Everything I keep in my flat for building thoughtful web apps.*
+
+**Languages**
+
+[https://img.shields.io/badge/JavaScript-114EA0?style=for-the-badge&logo=javascript&logoColor=FFFFFF]
+[https://img.shields.io/badge/Python-2E3B94?style=for-the-badge&logo=python&logoColor=FFFFFF]
+[https://img.shields.io/badge/TypeScript-D93B38?style=for-the-badge&logo=typescript&logoColor=FFFFFF]
+
+**Frameworks & Runtime**
+
+[https://img.shields.io/badge/React-D93B38?style=for-the-badge&logo=react&logoColor=FFFFFF]
+[https://img.shields.io/badge/Next.js-114EA0?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF]
+[https://img.shields.io/badge/Node.js-2E3B94?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF]
+
+**Tools**
+
+[https://img.shields.io/badge/Git-114EA0?style=for-the-badge&logo=git&logoColor=FFFFFF]
+[https://img.shields.io/badge/Docker-D93B38?style=for-the-badge&logo=docker&logoColor=FFFFFF]
+[https://img.shields.io/badge/VS_Code-2E3B94?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF]
+
+---
+
+### 📊 GitHub Stats
+
 <div align="center">
 
-### 📡 `TRANSMISSION LOG — GITHUB STATS`
-
-*The record of what I've built before the next outbreak*
-
-<br/>
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&bg_color=0d1f0d&border_color=4a7c3f&title_color=8fbc5a&icon_color=c9a84c&text_color=a8c895&hide_border=false" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&bg_color=0d1f0d&border_color=4a7c3f&title_color=8fbc5a&text_color=a8c895" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=LesNicknicky&show_icons=true&bg_color=101935&border_color=114EA0&title_color=D93B38&icon_color=D93B38&text_color=F8F9FA&hide_border=false" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LesNicknicky&layout=compact&bg_color=101935&border_color=D93B38&title_color=FFFFFF&text_color=F8F9FA&hide_border=false" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_USERNAME&theme=dark&background=0D1F0D&border=4A7C3F&ring=8FBC5A&fire=C9A84C&currStreakLabel=8FBC5A&sideLabels=A8C895&dates=5A7A50" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=LesNicknicky&theme=dark&background=101935&border=114EA0&ring=D93B38&fire=D93B38&currStreakLabel=FFFFFF&sideLabels=F8F9FA&dates=9FB1D6" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-<div align="center">
+### 🎯 Current Objectives
 
-### 🗺️ `KNOWN OUTPOSTS — FIND ME`
+- **Guide future programmers** and share what I learn along the way
+- **Build useful, meaningful applications** that genuinely help people
+- **Master Computer Science** and grow into a well-rounded fullstack engineer
+- **Become an M.D.** specializing in Emergency Medicine
 
-*Safe houses across the network*
+**Travel List**
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d1f0d?style=for-the-badge&logo=firefox&logoColor=8fbc5a&labelColor=1a3d14)](https://yourportfolio.dev)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d1f0d?style=for-the-badge&logo=linkedin&logoColor=8fbc5a&labelColor=1a3d14)](https://linkedin.com/in/yourprofile)
-[![Twitter](https://img.shields.io/badge/TWITTER-0d1f0d?style=for-the-badge&logo=twitter&logoColor=8fbc5a&labelColor=1a3d14)](https://twitter.com/yourhandle)
-[![Email](https://img.shields.io/badge/RADIO_CONTACT-0d1f0d?style=for-the-badge&logo=gmail&logoColor=8fbc5a&labelColor=1a3d14)](mailto:youremail@example.com)
-
-</div>
-
----
-
-<div align="center">
-
-### 🔦 `CURRENT MISSION`
-
-```
-[ ACTIVE OBJECTIVE ]
-
-▸ To Guide Future Programmers
-▸ To Create Useful and Meaningful Applications for This... Dull World
-▸ To Master Computer Science
-▸ To Become an M.D. Specializing in Emergency Medicine
-▸ To Build Technology That Helps People Survive, Adapt, and Carry On
-
-[ SIDE QUESTS ]
-▸ 🇬🇧 United Kingdom .......... PRIORITY
-▸ 🇨🇦 Canada .................. LOCKED
-▸ 🇪🇺 Europe .................. DISCOVER
-▸ 🌎 The Rest of the World ... EVENTUALLY
-```
-
-<br/>
+| Destination | Status |
+| :--- | :--- |
+| 🇬🇧 United Kingdom | Priority |
+| 🇨🇦 Canada | On the list |
+| 🇪🇺 Europe | Next up |
+| 🌎 Rest of the World | Eventually |
 
 ---
 
-```
-**╔══════════════════════════════════════════════════════════════╗
-║                                                               ║
-║   FIREFLY MOTTO:  "When you're lost in the darkness...       ║
-║                    look for the light."                      ║
-║                                                              ║
-║   VISITOR COUNT  :  [ loading... ]                           ║
-║   LAST BROADCAST :  ![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=&style=flat-square)                     ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝**
-```
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2d5a27,1a3d14,4a7c3f&height=80&section=footer" />
+<p><em>"Properly charming code, built to last."</em></p>
 
-<sub>⚠️ No Fireflies were harmed in the making of this profile. Cordyceps kept at bay.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D93B38,40:2E3B94,100:114EA0&height=80&section=footer" width="100%" />
+
+<sub>☕ Fueled by tea, clean commits, and a questionable amount of optimism.</sub>
 
 </div>
