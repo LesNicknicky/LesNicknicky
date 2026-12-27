@@ -3,7 +3,7 @@
 <div align="center">
 
 <img src="./header.jpeg" width="100%" alt="Rahiem Reyel — London Calling • Developer Material" />
-
+<a href="https://developermaterialrahiem.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-114EA0?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" /></a>
 <br/>
 
 <p><strong>Wanted: One (reasonably functional) developer. Mildly chaotic, alarmingly reliable when it counts.</strong></p>
