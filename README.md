@@ -70,12 +70,13 @@
 ### 📊 Evidence I Do, in Fact, Write Code
 
 <p>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LesNicknicky&theme=tokyonight" alt="GitHub Stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LesNicknicky&theme=tokyonight" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/JavaScript_(The_Main_Event)-D93B38?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-114EA0?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
 </p>
-
 <p>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=LesNicknicky&theme=dark&background=101935&border=114EA0&ring=D93B38&fire=D93B38&currStreakLabel=FFFFFF&sideLabels=F8F9FA&dates=9FB1D6" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/FastAPI-2E3B94?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Hono-D93B38?style=for-the-badge&logo=hono&logoColor=FFFFFF" alt="Hono" />
+  <img src="https://img.shields.io/badge/Docker-114EA0?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Docker" />
 </p>
 ---
 
