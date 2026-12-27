@@ -1,4 +1,4 @@
-<!-- LONDON CALLING — BOYFRIEND MATERIAL EDITION -->
+<!-- LONDON CALLING — LUC O'DONNELL EDITION -->
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 <br/>
 
-<p><strong>Wanted: One (dependable) developer. Practically perfect in every way.</strong></p>
+<p><strong>Wanted: One (reasonably functional) developer. Mildly chaotic, alarmingly reliable when it counts.</strong></p>
 
 <p>
   <a href="https://developermaterialrahiem.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-114EA0?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" /></a>
@@ -15,7 +15,7 @@
   <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/SAY_HELLO-D93B38?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=LesNicknicky&label=CALLERS&color=D93B38&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=LesNicknicky&label=PEOPLE_STARING&color=D93B38&style=flat-square" alt="Profile views" />
 
 </div>
 
@@ -23,40 +23,40 @@
 
 <div align="center">
 
-### 📋 About Me
+### 📋 The Vital Statistics (Try Not to Judge)
 
 <table>
   <tr>
     <td><strong>Name</strong></td>
-    <td>Rahiem Reyel <sub>(also known as <em>Leviathan</em>)</sub></td>
+    <td>Rahiem Reyel <sub>(<em>Leviathan</em>, if we're being dramatic about it)</sub></td>
   </tr>
   <tr>
-    <td><strong>Based in</strong></td>
-    <td>Manila, Philippines</td>
+    <td><strong>Currently</strong></td>
+    <td>Manila, Philippines — mentally somewhere with better drizzle</td>
   </tr>
   <tr>
-    <td><strong>Focus</strong></td>
+    <td><strong>Day Job Goal</strong></td>
     <td>Frontend Engineering &amp; Aspiring Fullstack Development</td>
   </tr>
   <tr>
-    <td><strong>Strength</strong></td>
-    <td>All-around utility — I adapt, learn fast, and ship clean work</td>
+    <td><strong>Selling Point</strong></td>
+    <td>All-around utility. Give me a problem and a cup of tea; I'll sort it out.</td>
   </tr>
   <tr>
-    <td><strong>Motto</strong></td>
+    <td><strong>Life Philosophy</strong></td>
     <td><em>"I never believed in luck, I just believe in myself."</em></td>
   </tr>
 </table>
 
 ---
 
-### 🧰 The Toolkit
+### 🧰 Things I Actually Know How to Use
 
-<p><em>Mostly living in JavaScript—with a trusty lineup beside it.</em></p>
+<p><em>Mostly living in JavaScript, because apparently I enjoy living dangerously—with a few respectable friends along for the ride.</em></p>
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript_(Daily_Driver)-D93B38?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-114EA0?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript_(The_Main_Event)-D93B38?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript_(When_I'm_Behaving)-114EA0?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Vite-2E3B94?style=for-the-badge&logo=vite&logoColor=FFFFFF" alt="Vite" />
@@ -67,7 +67,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Evidence I Do, in Fact, Write Code
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=LesNicknicky&show_icons=true&bg_color=101935&border_color=114EA0&title_color=D93B38&icon_color=D93B38&text_color=F8F9FA&hide_border=false" alt="GitHub Stats" />
@@ -80,30 +80,30 @@
 
 ---
 
-### 🎯 Current Objectives
+### 🎯 The Master Plan (Subject to Slight Panic)
 
 <table>
   <tr>
-    <td><strong>Missions</strong></td>
+    <td><strong>Actual Goals</strong></td>
     <td>
-      ▸ Guide future programmers &amp; share what I learn<br/>
-      ▸ Build useful, meaningful applications<br/>
+      ▸ Guide future programmers (so they make slightly better mistakes than I did)<br/>
+      ▸ Build useful, meaningful apps that don't make the world worse<br/>
       ▸ Master Computer Science &amp; fullstack development<br/>
-      ▸ Become an M.D. specializing in Emergency Medicine
+      ▸ Become an M.D. specializing in Emergency Medicine — because why do one hard thing?
     </td>
   </tr>
   <tr>
-    <td><strong>Travel List</strong></td>
+    <td><strong>Escape Routes</strong></td>
     <td>
-      🇬🇧 United Kingdom (Priority) · 🇨🇦 Canada · 🇪🇺 Europe · 🌎 Worldwide
+      🇬🇧 United Kingdom (Obviously) · 🇨🇦 Canada · 🇪🇺 Europe · 🌎 Literally Everywhere Else
     </td>
   </tr>
 </table>
 
-<p><em>"Properly charming code, built to last."</em></p>
+<p><em>"Not quite a disaster. Practically boyfriend—er, developer—material."</em></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D93B38,40:2E3B94,100:114EA0&height=80&section=footer" width="100%" alt="Footer" />
 
-<sub>☕ Fueled by tea, clean commits, and a questionable amount of optimism.</sub>
+<sub>☕ Fueled by strong tea, clean commits, and deeply questionable amounts of optimism.</sub>
 
 </div>
