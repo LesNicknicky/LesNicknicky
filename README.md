@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:114EA0,60:2E3B94,100:D93B38&height=190&section=header&text=RAHIEM%20REYEL&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=London%20Calling%20%E2%80%A2%20Developer%20Material&descSize=18&descAlignY=62" width="100%" alt="Rahiem Reyel" />
+<img src="./header.jpg" width="100%" alt="Rahiem Reyel — London Calling • Developer Material" />
 
 <br/>
 
