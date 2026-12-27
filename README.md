@@ -2,7 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:114EA0,60:2E3B94,100:D93B38&height=190&section=header&text=RAHIEM%20REYEL&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=London%20Calling%20%E2%80%A2%20Frontend%20%26%20Aspiring%20Fullstack&descSize=18&descAlignY=62" width="100%" alt="Rahiem Reyel Header" />
+<img src="./header.jpg" width="100%" alt="Rahiem Reyel — London Calling • Developer Material" />
+
+<br/>
 
 <p><strong>Wanted: One (dependable) developer. Practically perfect in every way.</strong></p>
 
@@ -50,21 +52,16 @@
 
 ### 🧰 The Toolkit
 
-<p><em>Everything I keep in my flat for building thoughtful web apps.</em></p>
+<p><em>Mostly living in JavaScript—with a trusty lineup beside it.</em></p>
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-114EA0?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-2E3B94?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-D93B38?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript_(Daily_Driver)-D93B38?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-114EA0?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/React-D93B38?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-114EA0?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-2E3B94?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Git-114EA0?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-D93B38?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vite-2E3B94?style=for-the-badge&logo=vite&logoColor=FFFFFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Hono-D93B38?style=for-the-badge&logo=hono&logoColor=FFFFFF" alt="Hono" />
+  <img src="https://img.shields.io/badge/Docker-114EA0?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Docker" />
   <img src="https://img.shields.io/badge/VS_Code-2E3B94?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
 </p>
 
